@@ -1,0 +1,93 @@
+body{
+    background-color: #c9c9c9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    gap: 15px;
+}
+
+.pet-avatar{
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.btn-acao{
+    background-color: #ff6b6b;
+    color: #874040;
+    padding: 8px 18px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    width: 180px;
+}
+
+/*efeito ao passar o mousse por cima*/
+.btn-acao:hover {
+    background-color: #ff4747; /*muda a cor do botão ao passar o mousse em cima*/
+    transform: transLateY(-2px); /*botão levanta*/
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15); /*sombra*/
+}
+
+/*efeito ao clicar*/
+
+.btn-acao:active{
+    transform: transLateY(1px); /*o botão afunda ao clicar*/
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.painel-status{
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /*espaço de um para o outro*/
+    width: 250px;
+    margin: 10px 0;
+}
+
+/*alinhamento do texto com a barra*/
+.status-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #413232;
+}
+
+/*estilo da barra de progresso*/
+.barra{
+    width: 190px;
+    height: 12px;
+    appearance: none; /*remove o visual padrão do navegador*/
+    -webkit-appearance: none;
+}
+
+/*cor de fundo da barra*/
+.barra.fome::-webkit-progress-bar{
+    background-color: #8fa89b;
+    border-radius: 8px;
+}
+/*cor de preenchimento da barra (verde=alimentado)*/
+.barra.fome::-webkit-progress-value{
+    background-color: #2ecc71;
+    border-radius: 8px;
+}
+/*cor de fundo da barra felicidade*/
+.barra.felicidade::-webkit-progress-bar{
+    background-color: #d1bfa1;
+    border-radius: 8px;
+}
+/*cor de preenchimento da barra felicidade (laranja=precisa de carinho)*/
+.barra.felicidade::-webkit-progress-value{
+    background-color: #f39c12;
+    border-radius: 8px;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Tamagotchi Virtual</title>
+    <link rel='stylesheet' href='style.css'>
+</head>
+
+<body>
+    <img src="gatinho.png" alt="gatinho" class="pet-avatar">
+
+    <!--exibe avisos e emoji-->
+    <p id="status-texto" style="font-size: 24px; font-weight: bold; font-family: sans-serif; margin: 5px;"></p>
+
+    <div class="painel-status">
+    <div class="status-item">
+        <!--label= rótulo-->
+        <label>Fome:</label>
+        <!--value= valor atual e max= limite maximo-->
+        <progress class="barra fome" value="70" max="100"></progress>
+    </div>
+    <div class="status-item">
+        <label>Felicidade:</label>
+        <progress class="barra felicidade" value="40" max="100"></progress>
+    </div>
+</div>
+
+    <button class="btn-acao" id="btn-Alimentar">alimentar</button>
+    <button class="btn-acao" id="btn-Carinho">carinho</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
